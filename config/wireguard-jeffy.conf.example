@@ -1,0 +1,13 @@
+# EXAMPLE ONLY — placeholders, no secrets. Keep real config private (mode 600).
+[Interface]
+Address = 10.99.250.2/32          # placeholder: commander assigns
+PrivateKey = <GENERATED ON ROUTER — never share>
+# Optional: DNS = <fleet-dns>
+ListenPort = 51820                 # optional; behind NAT usually omit
+
+[Peer]
+PublicKey = <FLEET HUB PUBLIC KEY>
+PresharedKey = <OPTIONAL PSK FROM COMMANDER>
+Endpoint = <fleet-hub-hostname-or-ip>:51820
+AllowedIPs = <fleet-subnets-list>  # placeholder: e.g. 10.30.0.0/24, 10.99.0.0/24 — commander sends final list
+PersistentKeepalive = 25
